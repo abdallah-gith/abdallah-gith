@@ -9,8 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdallhhany/">LinkedIn</a> ·
-  <a href="https://github.com/abdallah-gith">GitHub</a>
+  <a href="https://www.linkedin.com/in/abdallhhany/">LinkedIn</a>
 </p>
 
 ---
