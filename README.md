@@ -1,57 +1,49 @@
 <h1 align="center">Hi, I'm Abdallah Hany 👋</h1>
 
-<h3 align="center">Aspiring AI Engineer | Computer Science Student</h3>
-
 <p align="center">
-  Building my foundation in AI and Machine Learning through hands-on projects and continuous learning.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1100&color=36BCF7&center=true&vCenter=true&width=520&lines=Aspiring+AI+Engineer;Machine+Learning+Enthusiast;Exploring+Generative+AI+%26+LLMs" alt="Animated typing: Aspiring AI Engineer, Machine Learning Enthusiast, Exploring Generative AI and LLMs" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdallhhany/">LinkedIn</a>
+  CS Student @ Zagazig University · DEPI AI & Machine Learning Graduate
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdallhhany/">LinkedIn</a> ·
+  <a href="https://github.com/abdallah-gith">GitHub</a>
 </p>
 
 ---
 
 ### About Me
 
-- 🎓 Fourth-year Computer Science student at Zagazig University.
-- 📘 Completed the Digital Egypt Pioneers Initiative (DEPI) track in AI & Machine Learning (6 months).
-- 🤖 Interested in turning machine learning concepts into practical AI applications.
-- 🌱 Currently developing my knowledge of Deep Learning, Generative AI, and LLM-based systems.
-- 🎯 My career goal is to become an AI Engineer.
+- 🎓 Fourth-year Computer Science student.
+- 🤖 Interested in building practical AI applications.
+- 🌱 Currently exploring Deep Learning, Generative AI, and LLM-based systems.
 
-### Technical Skills
+### Tech Stack
 
-**Programming & Data**
-- Python
-- SQL
-- NumPy
-- Pandas
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Gemini API" />
+</p>
 
-**Machine Learning & AI Tools**
-- Scikit-learn
-- Gemini API
-- Streamlit
+### Interests
 
-### Areas I'm Exploring
-
-- Machine Learning & Deep Learning
-- Generative AI & Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- AI Agents & AI Application Development
-- Computer Vision
-- Natural Language Processing (NLP)
+Machine Learning · Deep Learning · Generative AI · LLMs · RAG · AI Agents · Computer Vision · NLP
 
 ### Featured Projects
 
 **[Customer Churn Prediction](https://github.com/abdallah-gith/Customer-Churn-Prediction)**  
-An end-to-end machine learning project that predicts customer churn and combines model explainability, business insights, and a Gemini-powered AI analyst.
+End-to-end churn prediction with explainability, business insights, and a Gemini-powered AI analyst.
 
 **[AURA – AI Therapy](https://github.com/abdallah-gith/AURA-AI-Therapy)**  
-An AI-focused project exploring conversational support and intelligent interactions.
-
-**[Cryptography Visualizer](https://github.com/aelaraby6/Cryptography-Visualizer)**  
-Contributed AES and DES encryption algorithm implementations to this educational cryptography project.
+An AI project exploring conversational support and intelligent interactions.
 
 ---
 
