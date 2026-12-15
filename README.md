@@ -29,7 +29,7 @@
 <p>
   <img src="https://img.shields.io/badge/Programming_%26_OOP-2563EB?style=flat-square" alt="Programming and OOP" />
   <img src="https://img.shields.io/badge/CS_Fundamentals_%26_DSA-0F766E?style=flat-square" alt="Computer Science fundamentals and data structures and algorithms" />
-  <img src="https://img.shields.io/badge/Data-Science-0EA5A4?style=flat-square" alt="Data Science" />
+  <img src="https://img.shields.io/badge/Data_Science-0EA5A4?style=flat-square" alt="Data Science" />
   <img src="https://img.shields.io/badge/Machine_Learning_%26_AI-DB6D28?style=flat-square" alt="Machine learning and AI" />
 </p>
 
