@@ -13,10 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dishatimbadiya/Neural-Network-Visualization/main/NN_vis.gif" width="420" alt="Animated neural network learning visualization" />
-</p>
-<p align="center">
-  <sub>Neural network animation · <a href="https://github.com/Dishatimbadiya/Neural-Network-Visualization">visualization source</a></sub>
+  <img src="https://raw.githubusercontent.com/abdallah-gith/abdallah-gith/main/neural-network.svg" width="520" alt="Animated neural network visualization" />
 </p>
 
 ---
@@ -25,15 +22,15 @@
 
 - 🎓 Fourth-year Computer Science student.
 - 🤖 Interested in building practical AI applications.
-- 🌱 Currently exploring Deep Learning, Generative AI, and LLM-based systems.
+- 🌱 Exploring Deep Learning, Generative AI, and LLM-based systems.
 
 ### Core Skills
 
-- Programming
+- Programming & Object-Oriented Programming
 - Computer Science Fundamentals
 - Data Structures & Algorithms
 - Database Management
-- Machine Learning
+- Machine Learning & AI
 
 ### Interests
 
