@@ -12,6 +12,13 @@
   <a href="https://www.linkedin.com/in/abdallhhany/">LinkedIn</a>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Dishatimbadiya/Neural-Network-Visualization/main/NN_vis.gif" width="420" alt="Animated neural network learning visualization" />
+</p>
+<p align="center">
+  <sub>Neural network animation · <a href="https://github.com/Dishatimbadiya/Neural-Network-Visualization">visualization source</a></sub>
+</p>
+
 ---
 
 ### About Me
@@ -20,21 +27,17 @@
 - 🤖 Interested in building practical AI applications.
 - 🌱 Currently exploring Deep Learning, Generative AI, and LLM-based systems.
 
-### Tech Stack
+### Core Skills
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Gemini API" />
-</p>
+- Programming
+- Computer Science Fundamentals
+- Data Structures & Algorithms
+- Database Management
+- Machine Learning
 
 ### Interests
 
-Machine Learning · Deep Learning · Generative AI · LLMs · RAG · AI Agents · Computer Vision · NLP
+Generative AI · Deep Learning · LLMs · RAG · AI Agents · Computer Vision · NLP
 
 ### Featured Projects
 
