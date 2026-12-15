@@ -24,13 +24,12 @@
 - 🤖 Interested in building practical AI applications.
 - 🌱 Exploring Deep Learning, Generative AI, and LLM-based systems.
 
-### Core Skills
+### Technical Foundation
 
-- Programming & Object-Oriented Programming
-- Computer Science Fundamentals
-- Data Structures & Algorithms
-- Database Management
-- Machine Learning & AI
+- Software Development & OOP
+- Data Structures, Algorithms & Problem Solving
+- Database Systems
+- Machine Learning
 
 ### Interests
 
