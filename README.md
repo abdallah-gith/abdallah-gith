@@ -24,12 +24,14 @@
 - 🤖 Interested in building practical AI applications.
 - 🌱 Exploring Deep Learning, Generative AI, and LLM-based systems.
 
-### Technical Foundation
+### Core Skills
 
-- Software Development & OOP
-- Data Structures, Algorithms & Problem Solving
-- Database Systems
-- Machine Learning
+<p>
+  <img src="https://img.shields.io/badge/Programming_%26_OOP-2563EB?style=flat-square" alt="Programming and OOP" />
+  <img src="https://img.shields.io/badge/CS_Fundamentals_%26_DSA-0F766E?style=flat-square" alt="Computer Science fundamentals and data structures and algorithms" />
+  <img src="https://img.shields.io/badge/Database_Management-7C3AED?style=flat-square" alt="Database management" />
+  <img src="https://img.shields.io/badge/Machine_Learning_%26_AI-DB6D28?style=flat-square" alt="Machine learning and AI" />
+</p>
 
 ### Interests
 
