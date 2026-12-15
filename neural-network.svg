@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+  <title id="title">Animated neural network</title>
+  <desc id="desc">A minimal neural network with softly pulsing connections and nodes.</desc>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity=".72"/>
+    </linearGradient>
+    <radialGradient id="node">
+      <stop offset="0" stop-color="#e0f2fe"/>
+      <stop offset=".45" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </radialGradient>
+    <filter id="glow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .edge{fill:none;stroke:url(#line);stroke-width:2;stroke-linecap:round;stroke-dasharray:7 12;animation:flow 5s linear infinite}
+      .edge:nth-child(2n){animation-delay:-2.5s}
+      .node{fill:url(#node);filter:url(#glow);transform-box:fill-box;transform-origin:center;animation:pulse 3.2s ease-in-out infinite}
+      .node:nth-of-type(2n){animation-delay:-1.2s}
+      @keyframes flow{to{stroke-dashoffset:-76;opacity:.95}}
+      @keyframes pulse{0%,100%{transform:scale(.88);opacity:.72}50%{transform:scale(1.16);opacity:1}}
+      @media(prefers-reduced-motion:reduce){.edge,.node{animation:none}}
+    </style>
+  </defs>
+  <g opacity=".95">
+    <path class="edge" d="M90 48 L330 32 M90 48 L330 92 M90 48 L330 158 M90 48 L330 222"/>
+    <path class="edge" d="M90 130 L330 32 M90 130 L330 92 M90 130 L330 158 M90 130 L330 222"/>
+    <path class="edge" d="M90 212 L330 32 M90 212 L330 92 M90 212 L330 158 M90 212 L330 222"/>
+    <path class="edge" d="M330 32 L570 60 M330 32 L570 130 M330 32 L570 200"/>
+    <path class="edge" d="M330 92 L570 60 M330 92 L570 130 M330 92 L570 200"/>
+    <path class="edge" d="M330 158 L570 60 M330 158 L570 130 M330 158 L570 200"/>
+    <path class="edge" d="M330 222 L570 60 M330 222 L570 130 M330 222 L570 200"/>
+    <path class="edge" d="M570 60 L810 92 M570 60 L810 168 M570 130 L810 92 M570 130 L810 168 M570 200 L810 92 M570 200 L810 168"/>
+  </g>
+  <g>
+    <circle class="node" cx="90" cy="48" r="10"/><circle class="node" cx="90" cy="130" r="10"/><circle class="node" cx="90" cy="212" r="10"/>
+    <circle class="node" cx="330" cy="32" r="11"/><circle class="node" cx="330" cy="92" r="11"/><circle class="node" cx="330" cy="158" r="11"/><circle class="node" cx="330" cy="222" r="11"/>
+    <circle class="node" cx="570" cy="60" r="11"/><circle class="node" cx="570" cy="130" r="11"/><circle class="node" cx="570" cy="200" r="11"/>
+    <circle class="node" cx="810" cy="92" r="12"/><circle class="node" cx="810" cy="168" r="12"/>
+  </g>
+</svg>
